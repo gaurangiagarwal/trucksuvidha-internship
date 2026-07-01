@@ -27,14 +27,129 @@
         align-items: flex-start;
     }
 
-    .hero-container {
+    .hero-container,
+    .city-hero-container,
+    .company-info-container,
+    .quote-container {
+        grid-template-columns: 1fr;
+    }
+
+    .city-hero-container {
+        gap: 32px;
+    }
+
+    .quote-container {
+        gap: 30px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .enquiry-form {
+        max-width: 100%;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .container {
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .company-info-section,
+    .services-section,
+    .states-section,
+    .cities-section,
+    .routes-section,
+    .faq-section,
+    .quote-section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .company-info-content h2,
+    .quote-content h2 {
+        font-size: 28px;
+    }
+
+    .company-info-content p {
+        font-size: 15px;
+    }
+
+    .company-info-box,
+    .enquiry-form {
+        padding: 24px;
+    }
+
+    .section-header {
+        margin-bottom: 20px;
+    }
+
+    .quote-content {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer-content,
+    .footer-container,
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-column,
+    .footer-col {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-contact p {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        word-break: normal;
+        overflow-wrap: break-word;
+    }
+
+    .footer-contact span {
+        display: block;
+        max-width: 100%;
+        line-height: 1.6;
+    }
+
+    footer {
+        overflow-x: hidden;
+    }
+}
+
+@media (max-width: 700px) {
+    .route-finder-form {
         grid-template-columns: 1fr;
     }
 }
 
 @media (max-width: 600px) {
     .hero {
-        padding: 56px 0;
+        padding: 40px 0;
     }
 
     .hero h1 {
@@ -50,8 +165,12 @@
         text-align: center;
     }
 
+    .hero-image img {
+        height: 260px;
+    }
+
     .homepage-section {
-        padding: 48px 0;
+        padding: 35px 0;
     }
 
     .section-heading h2 {
@@ -62,26 +181,31 @@
         min-height: 240px;
     }
 
-}
-@media (max-width: 600px) {
     .logo-image {
         width: 140px;
     }
-}
-@media (max-width: 600px) {
-    .hero-image img {
-        height: 260px;
-    }
-}
-@media (max-width: 900px) {
-    .card-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-}
 
-@media (max-width: 600px) {
     .card-grid {
         grid-template-columns: 1fr;
+    }
+
+    .city-hero {
+        padding: 45px 0;
+    }
+
+    .city-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .city-hero-box {
+        padding: 24px;
+    }
+
+    .tag-list {
+        justify-content: flex-start;
+    }
+
+    .enquiry-form {
+        padding: 22px;
     }
 }
