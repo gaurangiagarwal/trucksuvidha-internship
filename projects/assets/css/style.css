@@ -637,3 +637,17 @@ section,
 .back-to-top.is-visible {
     display: grid;
 }
+.footer-contact-info p {
+    margin-bottom: 18px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+.footer-contact-info a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+.footer-contact-info a:hover {
+    text-decoration: underline;
+}
