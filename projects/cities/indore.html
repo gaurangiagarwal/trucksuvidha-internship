@@ -222,9 +222,6 @@
                         <p>
                             Explore transport services between Indore and Ujjain.
                         </p>
-                        <a href="../routes/indore-to-ujjain.html" class="card-link">
-                            View Route
-                        </a>
                     </article>
                     <article class="content-card">
                         <h3>Indore to Nagpur</h3>
@@ -251,9 +248,9 @@
                 </div>
 
                 <div class="tag-list">
-                    <a href="ujjain.html">Ujjain</a>
-                    <a href="dewas.html">Dewas</a>
-                    <a href="bhopal.html">Bhopal</a>
+                    <span>Ujjain</span>
+                    <span>Dewas</span>
+                    <span>Bhopal</span>
                 </div>
 
             </div>
@@ -341,24 +338,144 @@
         </section>
 
         <!-- Quote CTA -->
-        <section class="quote-section" id="quote">
-            <div class="container quote-container">
+       <section class="quote-section" id="quote">
 
-                <div class="quote-content">
-                    <p class="section-label">Transport Enquiry</p>
-                    <h2>Need Transport Services in Indore?</h2>
-                    <p>
-                        Share your source, destination, and goods details to
-                        begin your transport enquiry.
-                    </p>
+<div class="container quote-container">
 
-                    <a href="#contact" class="button">
-                        Submit Your Requirement
-                    </a>
-                </div>
+<div class="quote-content">
 
-            </div>
-        </section>
+<p class="section-label">
+Transport Enquiry
+</p>
+
+<h2>
+Request a Transport Quote
+</h2>
+
+<p>
+Share your pickup location, destination, vehicle type and goods details to receive suitable transport options.
+</p>
+
+</div>
+
+<form
+class="enquiry-form"
+id="enquiry-form"
+method="post"
+action="#">
+
+<div class="form-group">
+<label for="user-name">Name</label>
+<input
+type="text"
+id="user-name"
+name="name"
+placeholder="Enter your name"
+required>
+</div>
+
+<div class="form-group">
+<label for="user-phone">Phone Number</label>
+<input
+type="tel"
+id="user-phone"
+name="phone"
+placeholder="Enter your phone number"
+required>
+</div>
+
+<div class="form-row">
+
+<div class="form-group">
+<label for="source-city">Source City</label>
+<input
+type="text"
+id="source-city"
+name="source"
+placeholder="Ahmedabad"
+required>
+</div>
+
+<div class="form-group">
+<label for="destination-city">Destination City</label>
+<input
+type="text"
+id="destination-city"
+name="destination"
+placeholder="Mumbai"
+required>
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label for="vehicle-type">
+Vehicle Type
+</label>
+
+<select
+id="vehicle-type"
+name="vehicle"
+required>
+
+<option value="">
+Select Vehicle Type
+</option>
+
+<option value="mini-truck">
+Mini Truck
+</option>
+
+<option value="pickup">
+Pickup
+</option>
+
+<option value="full-truck-load">
+Full Truck Load
+</option>
+
+<option value="container-truck">
+Container Truck
+</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label for="goods-details">
+Goods Details
+</label>
+
+<textarea
+id="goods-details"
+name="goods"
+rows="4"
+placeholder="Describe your shipment"
+required></textarea>
+
+</div>
+
+<button
+class="button"
+type="submit">
+
+Submit Enquiry
+
+</button>
+
+<p
+id="form-message"
+class="form-message">
+</p>
+
+</form>
+
+</div>
+
+</section>
 
     </main>
 
